@@ -5,7 +5,7 @@ Sivuston palvelin tallentaa keräämänsä tiedot SQL-pohjaiseen tietokantapalve
 
 ![arkkitehtuuri](https://github.com/TimoKuukka/SmartHome/blob/main/docs/pictures/arkkitehtuuri.drawio.png)
 
-## 
+## Web-palvelin
 Palvelin toteutetaan Node.js-kirjaston toimintojen avulla. Seuraavassa taulukossa on joitakin linkkejä vanhoihin Node.js-harjoituksiin ja internetin tietolähteisiin.
 
 | Linkki | Sisältö |
